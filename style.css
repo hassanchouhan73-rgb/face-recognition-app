@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+video {
+  border: 2px solid #333;
+  border-radius: 10px;
+}
+
+.controls {
+  margin-top: 15px;
+}
+
+input {
+  padding: 5px 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 6px 12px;
+  font-size: 16px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
