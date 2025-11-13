@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Face Recognition Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Face Recognition Anti-Beggary</h2>
+
+  <div>
+    <video id="video" width="400" height="300" autoplay muted></video>
+  </div>
+
+  <div class="controls">
+    <input type="text" id="personName" placeholder="Enter Name">
+    <button id="registerBtn">Register Person</button>
+    <button id="recognizeBtn">Recognize Person</button>
+  </div>
+
+  <div id="result"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/face-api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
